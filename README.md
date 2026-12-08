@@ -6,4 +6,4 @@ Kelas           : C inf
 
 Hobby           : Menonton, Membaca, Melukis, bersepeda Semuanya saya suka
 
-Pertemuan       : 07 SQUENCE DIAGRAM ; Interaksi Objek Berdasarkan Skenario dan Kandidat Class
+Pertemuan       : 08 Class Diagram Desain ; Dari Kebutuhan dan Skenario ke Model Desain

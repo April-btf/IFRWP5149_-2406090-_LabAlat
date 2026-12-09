@@ -9,4 +9,4 @@ Pembuat           : Aprilia Fauziah 2406090
 Versi dan tanggal : v01 / 04-11-2026
 Asumsi            : Hak akses sesuai; autentikasi di luar latihan
 Pemeriksaan       :  [hasil review] 
-Riwayat revisi    : USE CASE DIAGRAM LANJUTAN: pertemuan 5/6 ke 7
+Riwayat revisi    : -

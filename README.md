@@ -6,4 +6,4 @@ Kelas           : C inf
 
 Hobby           : Menonton, Membaca, Melukis, bersepeda Semuanya saya suka
 
-Pertemuan       : 09 COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE KOMPONEN PERANGKAT LUNAK
+Pertemuan       : PERTEMUAN 10 DEPLOYMENT DIAGRAM: DARI KOMPONEN KE LINGKUNGAN IMPLEMENTASI
